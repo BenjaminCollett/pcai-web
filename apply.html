@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply for Capital — Private Credit AI</title>
+  <meta name="description" content="Submit your application to access private credit capital. Fast decisions, AI-powered underwriting.">
+  <link rel="canonical" href="https://privatecreditai.com/apply.html">
+
+  <meta property="og:type"        content="website">
+  <meta property="og:url"         content="https://privatecreditai.com/apply.html">
+  <meta property="og:title"       content="Apply for Capital — Private Credit AI">
+  <meta property="og:description" content="Submit your application to access private credit capital. Fast decisions, AI-powered underwriting.">
+  <meta property="og:site_name"   content="Private Credit AI">
+  <meta name="twitter:card"       content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">Private Credit <span>AI</span></a>
+      <ul class="nav__links">
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="blog/index.html">Insights</a></li>
+        <li><a href="index.html#get-access" class="nav__cta">Get Early Access</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <div class="container">
+      <span class="section-label">Capital Access</span>
+      <h1>Apply for Private Credit Capital</h1>
+      <p>We work with direct lending funds and family offices to match qualified borrowers with the right capital. Tell us about your financing need and we'll be in touch within two business days.</p>
+    </div>
+  </div>
+
+  <!-- FORM SECTION -->
+  <section class="inner-form-section">
+    <div class="container">
+      <div class="form-wrapper">
+        <div class="form-card" style="max-width:620px;margin:0 auto;">
+          <h3>Capital Application</h3>
+          <form data-emailjs id="apply-form">
+            <div class="form-group">
+              <label for="apply-name">Full Name</label>
+              <input type="text" id="apply-name" name="name" required placeholder="James Whitmore">
+            </div>
+            <div class="form-group">
+              <label for="apply-email">Work Email</label>
+              <input type="email" id="apply-email" name="email" required placeholder="james@company.com">
+            </div>
+            <div class="form-group">
+              <label for="apply-company">Company / Business Name</label>
+              <input type="text" id="apply-company" name="company" required placeholder="Whitmore Holdings Ltd">
+            </div>
+            <div class="form-group">
+              <label for="apply-role">Your Role</label>
+              <select id="apply-role" name="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="CEO / Founder">CEO / Founder</option>
+                <option value="CFO">CFO</option>
+                <option value="Finance Director">Finance Director</option>
+                <option value="Advisor / Broker">Advisor / Broker</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="apply-type">Financing Type</label>
+              <select id="apply-type" name="financing_type" required>
+                <option value="" disabled selected>Select financing type</option>
+                <option value="Term Loan">Term Loan</option>
+                <option value="Revolving Credit">Revolving Credit Facility</option>
+                <option value="Mezzanine">Mezzanine / Subordinated Debt</option>
+                <option value="Real Estate Bridge">Real Estate Bridge Loan</option>
+                <option value="Sponsor-backed">Sponsor-backed Acquisition Finance</option>
+                <option value="Venture Debt">Venture Debt</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="apply-amount">Capital Requirement (approximate)</label>
+              <select id="apply-amount" name="amount" required>
+                <option value="" disabled selected>Select range</option>
+                <option value="Under £2m">Under £2m</option>
+                <option value="£2m–£10m">£2m – £10m</option>
+                <option value="£10m–£50m">£10m – £50m</option>
+                <option value="£50m+">£50m+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="apply-detail">Tell us about your business and use of funds</label>
+              <textarea id="apply-detail" name="detail" placeholder="Brief description of your business, revenue, EBITDA, purpose of capital, and timeline…" required></textarea>
+            </div>
+            <div class="form-error"></div>
+            <button type="submit" class="btn btn--primary btn--full mt-16">Submit Application</button>
+          </form>
+        </div>
+        <div class="form-success" style="display:none;max-width:620px;margin:0 auto;">
+          <div class="form-success__icon">&#10003;</div>
+          <h4>Application received</h4>
+          <p>Thank you for submitting your application. A member of the Private Credit AI team will review your details and be in touch within two business days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="nav__logo">Private Credit <span>AI</span></a>
+          <p>The intelligence layer for private credit — deal sourcing, due diligence automation, and portfolio monitoring.</p>
+        </div>
+        <div class="footer__col">
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#get-access">Get Early Access</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="enquire.html">Enquire</a></li>
+            <li><a href="partner.html">Partner With Us</a></li>
+            <li><a href="blog/index.html">Insights</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Capital</h5>
+          <ul>
+            <li><a href="apply.html">Apply for Capital</a></li>
+            <li><a href="enquire.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2025 Private Credit AI. All rights reserved.</span>
+        <span>privatecreditai.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  <script src="assets/main.js"></script>
+  <script src="assets/chatbot.js"></script>
+
+</body>
+</html>

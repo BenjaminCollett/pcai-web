@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Private Credit AI — Intelligent Deal Flow & Portfolio Intelligence",
+    "description": "AI-powered deal sourcing, due diligence automation and portfolio monitoring for direct lenders, family offices and private debt funds."
+  },
+  "apply": {
+    "title": "Apply for Capital — Private Credit AI",
+    "description": "Submit your application to access private credit capital. Fast decisions, AI-powered underwriting."
+  },
+  "enquire": {
+    "title": "Enquire — Private Credit AI",
+    "description": "Get in touch with the Private Credit AI team. We work with lenders, borrowers, advisors and fund managers."
+  },
+  "partner": {
+    "title": "Partner With Us — Private Credit AI",
+    "description": "Explore partnership and integration opportunities with Private Credit AI."
+  },
+  "blog": {
+    "title": "Insights — Private Credit AI",
+    "description": "Analysis, research and commentary on private credit markets, AI in finance, and direct lending trends."
+  }
+}
